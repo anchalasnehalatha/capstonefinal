@@ -7,16 +7,16 @@ So that I can test the full user journey
 Scenario: Successful user registration
 Given I am on the Demoblaze home page
 When I navigate to the registration page
-And I enter account details with username "pjkishore" and password "pjkishore"
+And I enter account details with username "anchalasnehalatha@gmail.com" and password "#Sneha@123"
 And I click the "Sign up" button
 Then a "Sign up successful." alert should be displayed
 
 Scenario: End-to-end flow from login to purchase
 Given I am on the Demoblaze home page
 When I navigate to the login page
-And I enter login username "pjkishore" and password "pjkishore"
+And I enter login username "anchalasnehalatha@gmail.com" and password "#Sneha@123"
 And I click the "Log in" button
-Then I should be logged in as "pjkishore"
+Then I should be logged in as "anchalasnehalatha@gmail.com"
 And I add "Iphone 6 32gb" to the cart
 And I view the shopping cart
 And the cart should display the correct products and total price
